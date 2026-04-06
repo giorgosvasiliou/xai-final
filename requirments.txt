@@ -1,0 +1,8 @@
+python version 3.10
+numpy
+shap
+datasets
+sklearn.feature_extraction.text
+sklearn.metrics
+sklearn.linear_model
+collections
